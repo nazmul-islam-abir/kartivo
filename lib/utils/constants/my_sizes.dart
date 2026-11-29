@@ -1,6 +1,9 @@
 class my_sizes {
   my_sizes._();
 
+  static const double onboardingAnimationSize = 280;
+
+
   // Spacing between content items and groups.
   static const double itemSpacingSmall = 8;
   static const double itemSpacing = 12;

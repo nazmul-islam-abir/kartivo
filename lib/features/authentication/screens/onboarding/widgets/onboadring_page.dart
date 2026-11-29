@@ -17,6 +17,7 @@ class OnBoadingPage extends StatelessWidget {
   final String onboarding_title;
   final String onboarding_subtitle;
 
+
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -27,12 +28,29 @@ class OnBoadingPage extends StatelessWidget {
       ),
       child: Column(
         children: [
-          Lottie.asset(onboarding_animation),
+          SizedBox(
+            height: my_sizes.onboardingAnimationSize,
+            width: double.infinity,
+
+            child: Transform.translate(
+              offset: const Offset(0, 12),
+              child: Transform.scale(
+                scale: 0.9,
+                child: Lottie.asset(
+                  onboarding_animation,
+                  width: my_sizes.onboardingAnimationSize,
+                  height: my_sizes.onboardingAnimationSize,
+                  fit: BoxFit.contain,
+                ),
+              ),
+            ),
+          ),
           Text(
             onboarding_title,
             style: Theme.of(context).textTheme.titleLarge,
             textAlign: TextAlign.center,
           ),
+          const SizedBox(height: my_sizes.itemSpacing),
           Text(
             onboarding_subtitle,
             style: Theme.of(context).textTheme.titleMedium,
