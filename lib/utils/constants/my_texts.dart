@@ -15,4 +15,9 @@ class my_texts {
   static const String onboardingDeliveryTitle = 'Your order, delivered with care';
   static const String onboardingDeliverySubtitle =
       'Track your order and get your new favorites delivered right to your door.';
+
+
+  //login Page
+
+
 }

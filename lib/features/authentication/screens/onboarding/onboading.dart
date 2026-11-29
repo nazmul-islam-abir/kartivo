@@ -15,6 +15,7 @@ import 'package:get/get_core/src/get_main.dart';
 class OnBoarding_Screen extends StatefulWidget {
   const OnBoarding_Screen({super.key});
 
+
   @override
   State<OnBoarding_Screen> createState() => _OnBoarding_ScreenState();
 }
@@ -30,12 +31,11 @@ class _OnBoarding_ScreenState extends State<OnBoarding_Screen> {
           PageView(
             controller: controller.Page_Controller,
             onPageChanged: controller.UpdatePage_Indicator,
-            children: [
-              OnBoadingPage(
-                onboarding_animation: my_image_string.makepayment,
-                onboarding_title: my_texts.onboardingPaymentTitle,
-                onboarding_subtitle: my_texts.onboardingPaymentSubtitle,
-              ),
+            children: [OnBoadingPage(
+              onboarding_animation: my_image_string.makepayment,
+              onboarding_title: my_texts.onboardingPaymentTitle,
+              onboarding_subtitle: my_texts.onboardingPaymentSubtitle,
+            ),
               OnBoadingPage(
                 onboarding_animation: my_image_string.shoppingBagAnimation,
                 onboarding_title: my_texts.onboardingShoppingTitle,

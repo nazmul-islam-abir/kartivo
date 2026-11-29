@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
-
 import '../../../../../utils/constants/my_device_helper.dart';
-
 import '../../../../../utils/constants/my_sizes.dart';
 
 class OnBoadingPage extends StatelessWidget {
@@ -17,13 +15,12 @@ class OnBoadingPage extends StatelessWidget {
   final String onboarding_title;
   final String onboarding_subtitle;
 
-
   @override
   Widget build(BuildContext context) {
     return Padding(
       padding: EdgeInsets.only(
-        right: my_sizes.pageHorizontalPadding,
         left: my_sizes.pageHorizontalPadding,
+        right: my_sizes.pageHorizontalPadding,
         top: my_device_helper.getAppbar_Height(),
       ),
       child: Column(
@@ -31,7 +28,6 @@ class OnBoadingPage extends StatelessWidget {
           SizedBox(
             height: my_sizes.onboardingAnimationSize,
             width: double.infinity,
-
             child: Transform.translate(
               offset: const Offset(0, 12),
               child: Transform.scale(

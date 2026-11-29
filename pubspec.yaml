@@ -70,6 +70,7 @@ flutter:
     - assets/applogo/cartivo-logo.png
     - assets/applogo/cartivo-text-transparent.png
     - assets/applogo/cartivo-transparent.png
+    - assets/onboarding_images/
 
 
   fonts:
