@@ -1,8 +1,5 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cartivo/features/authentication/screens/common/forgotpass_cross_button.dart';
 import 'package:flutter/material.dart';
-import 'package:get/get_core/src/get_main.dart';
-import 'package:get/get_navigation/src/extension_navigation.dart';
-
 import '../../../../../utils/constants/my_image_string.dart';
 import '../../../../../utils/constants/my_sizes.dart';
 import '../../common/my_auth_screen_padding.dart';
@@ -26,15 +23,7 @@ class _resetpass_screenState extends State<resetpass_screen> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.end,
-                  children: [
-                    IconButton(
-                      onPressed: () => Get.offAll(() => login_screen()),
-                      icon: Icon(Icons.close),
-                    ),
-                  ],
-                ),
+                forgetPass_cross_btn(screen_redirect: login_screen()),
 
                 SizedBox(height: my_sizes.itemSpacing),
                 Image.asset(
