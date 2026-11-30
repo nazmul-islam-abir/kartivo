@@ -1,3 +1,4 @@
+import 'package:cartivo/utils/constants/my_sizes.dart';
 import 'package:flutter/material.dart';
 
 class my_elevated_button_theme {
@@ -6,6 +7,7 @@ class my_elevated_button_theme {
   static final ElevatedButtonThemeData my_light_elevated_button_theme =
       ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
+
           backgroundColor: const Color(0xFF111111),
           foregroundColor: Colors.white,
           disabledBackgroundColor: const Color(0xFFE5E5E5),
@@ -13,7 +15,7 @@ class my_elevated_button_theme {
           elevation: 0,
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
           minimumSize: const Size(0, 48),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4)),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(my_sizes.radiusSmall)),
           textStyle: const TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,

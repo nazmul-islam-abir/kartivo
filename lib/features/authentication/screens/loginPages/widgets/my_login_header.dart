@@ -13,7 +13,7 @@ class my_login_header extends StatelessWidget {
       children: [
         //title
         Text(
-          "Shop Your Way",
+          "Welcome Back!",
           style: Theme.of(context).textTheme.headlineMedium,
         ),
         //space
@@ -21,7 +21,7 @@ class my_login_header extends StatelessWidget {
 
         //subtitle
         Text(
-          "Sit back and relax while your favorite products make their way to you.",
+          "Sign in to continue exploring and enjoy a seamless shopping experience.",
           style: Theme.of(context).textTheme.titleMedium,
         ),
       ],

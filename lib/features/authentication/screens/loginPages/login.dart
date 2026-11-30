@@ -5,7 +5,6 @@ import 'package:cartivo/features/authentication/screens/loginPages/widgets/commo
 import 'package:cartivo/utils/constants/my_sizes.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-
 import 'Styles/constant.dart';
 
 class login_screen extends StatelessWidget {
@@ -39,6 +38,7 @@ class login_screen extends StatelessWidget {
 
                 //google facebook Social log in
                 my_social_login(),
+                SizedBox(height: my_sizes.buttonHeightLarge*3,),
               ],
             ),
           ),

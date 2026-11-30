@@ -1,5 +1,8 @@
+import 'package:cartivo/features/authentication/screens/signupPages/signup.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:iconsax/iconsax.dart';
 
 import '../../../../../utils/constants/my_sizes.dart';
@@ -16,7 +19,7 @@ class my_login_form extends StatelessWidget {
       children: [
         TextFormField(
           decoration: InputDecoration(
-            prefixIcon: Icon(Iconsax.direct_right),
+            prefixIcon: Icon(Icons.email),
             labelText: "Email",
           ),
         ),
@@ -58,7 +61,7 @@ class my_login_form extends StatelessWidget {
           height: my_sizes.buttonHeightLarge,
           width: double.infinity,
           child: Elevated_button(
-            on_Pressed: () {},
+            on_Pressed: () {  },
             child: Text("Login"),
           ),
         ),
@@ -69,8 +72,8 @@ class my_login_form extends StatelessWidget {
         SizedBox(
           height: my_sizes.buttonHeightLarge,
           width: double.infinity,
-          child: Elevated_button(
-            on_Pressed: () {},
+          child: OutlinedButton(
+            onPressed: ()=>Get.to(()=>signup_screen()),
             child: Text("Create Account"),
           ),
         ),
