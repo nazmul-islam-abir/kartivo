@@ -9,6 +9,7 @@ import 'package:iconsax/iconsax.dart';
 import '../../../../../utils/constants/my_sizes.dart';
 import '../../loginPages/login.dart';
 import '../../onboarding/widgets/elevated_button.dart';
+import '../verify_email.dart';
 
 class Signup_form extends StatelessWidget {
   const new({
@@ -123,7 +124,7 @@ class Signup_form extends StatelessWidget {
           height: my_sizes.buttonHeightLarge,
           width: double.infinity,
           child: Elevated_button(
-            on_Pressed: () {},
+            on_Pressed: ()=>Get.to(()=>verify_email_screen()),
             child: Text("Create Account"),
           ),
         ),

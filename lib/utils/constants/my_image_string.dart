@@ -11,8 +11,12 @@ class my_image_string {
       'assets/applogo/cartivo-transparent.png';
 
   // Current product and design image assets.
-  static const String facebook = 'assets/f.png';
-  static const String google= 'assets/g.png';
+  static const String facebook = 'assets/illustrations/f.png';
+  static const String google= 'assets/illustrations/g.png';
+  static const String forgot_password= 'assets/illustrations/forgot.png';
+  static const String reset_password= 'assets/illustrations/reset_password.png';
+  static const String verify_email= 'assets/illustrations/verifyEmail.png';
+  static const String verify_success= 'assets/illustrations/verify_success.png';
 
   // Lottie animation assets.
   static const String shoppingBagAnimation =

@@ -1,8 +1,10 @@
-import 'package:cartivo/features/authentication/screens/common/forgotpass_cross_button.dart';
 import 'package:flutter/material.dart';
+
+import '../../../../../common/forgotpass_cross_button.dart';
+import '../../../../../common/Styles/my_auth_screen_padding.dart';
 import '../../../../../utils/constants/my_image_string.dart';
 import '../../../../../utils/constants/my_sizes.dart';
-import '../../common/my_auth_screen_padding.dart';
+
 import '../../loginPages/login.dart';
 
 class resetpass_screen extends StatefulWidget {
@@ -26,6 +28,7 @@ class _resetpass_screenState extends State<resetpass_screen> {
                 forgetPass_cross_btn(screen_redirect: login_screen()),
 
                 SizedBox(height: my_sizes.itemSpacing),
+                //image link
                 Image.asset(
                   my_image_string.reset_password,
                   height: my_sizes.productCardImageHeight,
@@ -33,7 +36,6 @@ class _resetpass_screenState extends State<resetpass_screen> {
 
                 //header title subtitle
                 Column(
-
                   children: [
                     //title
                     Text(
@@ -46,7 +48,8 @@ class _resetpass_screenState extends State<resetpass_screen> {
                     //subtitle
                     Text(
                       "We've sent a password reset link to your email address. Please check your inbox :",
-                      style: Theme.of(context).textTheme.titleMedium,textAlign: TextAlign.center
+                      style: Theme.of(context).textTheme.titleMedium,
+                      textAlign: TextAlign.center,
                     ),
                     SizedBox(height: my_sizes.itemSpacingSmall),
                     Row(
@@ -61,7 +64,8 @@ class _resetpass_screenState extends State<resetpass_screen> {
                     SizedBox(height: my_sizes.itemSpacingSmall),
                     Text(
                       "Follow the instructions to reset your password.",
-                      style: Theme.of(context).textTheme.titleMedium,textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.titleMedium,
+                      textAlign: TextAlign.center,
                     ),
                   ],
                 ),

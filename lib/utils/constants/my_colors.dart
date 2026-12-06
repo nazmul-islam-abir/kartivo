@@ -8,6 +8,7 @@ class my_colors {
   static const Color onPrimary = Color(0xFFFFFFFF);
   static const Color secondary = Color(0xFF777777);
   static const Color accent = Color(0xFFD9B65D);
+  static const Color bannerPrimary = Color(0xFF455668);
 
   // Light theme colors.
   static const Color lightBackground = Color(0xFFFFFFFF);

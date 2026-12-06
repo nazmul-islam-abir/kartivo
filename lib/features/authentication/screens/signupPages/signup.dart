@@ -1,12 +1,13 @@
 import 'package:cartivo/features/authentication/screens/signupPages/widgets/my_login_navigator.dart';
 import 'package:cartivo/features/authentication/screens/signupPages/widgets/my_signup_form.dart';
 import 'package:cartivo/features/authentication/screens/signupPages/widgets/my_signup_header.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import '../../../../common/My_divider.dart';
+import '../../../../common/Styles/my_auth_screen_padding.dart';
+import '../../../../common/my_social_login.dart';
 import '../../../../utils/constants/my_sizes.dart';
-import '../loginPages/Styles/constant.dart';
-import '../loginPages/widgets/common/My_divider.dart';
-import '../loginPages/widgets/common/my_social_login.dart';
+
+
 
 
 class signup_screen extends StatelessWidget {
@@ -18,7 +19,7 @@ class signup_screen extends StatelessWidget {
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
-            padding: my_login_style.screen_padding_all,
+            padding: my_auth_style.screen_padding_all,
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,

@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 
-import '../loginPages/login.dart';
+
 
 class forgetPass_cross_btn extends StatelessWidget {
   final Widget screen_redirect;

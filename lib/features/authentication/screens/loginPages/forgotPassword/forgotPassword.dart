@@ -1,13 +1,13 @@
-import 'package:cartivo/features/authentication/screens/Password/forgotPassword/widgets/my_form.dart';
-import 'package:cartivo/features/authentication/screens/Password/forgotPassword/widgets/my_header.dart';
-import 'package:cartivo/features/authentication/screens/Password/forgotPassword/widgets/my_image.dart';
+import 'package:cartivo/features/authentication/screens/loginPages/forgotPassword/widgets/my_form.dart';
+import 'package:cartivo/features/authentication/screens/loginPages/forgotPassword/widgets/my_header.dart';
+import 'package:cartivo/features/authentication/screens/loginPages/forgotPassword/widgets/my_image.dart';
 import 'package:cartivo/features/authentication/screens/loginPages/login.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-
+import '../../../../../common/forgotpass_cross_button.dart';
+import '../../../../../common/Styles/my_auth_screen_padding.dart';
 import '../../../../../utils/constants/my_sizes.dart';
-import '../../common/forgotpass_cross_button.dart';
-import '../../common/my_auth_screen_padding.dart';
+
 
 class forgetPass_screen extends StatefulWidget {
   const forgetPass_screen({super.key});

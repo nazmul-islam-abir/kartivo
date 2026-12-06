@@ -1,12 +1,13 @@
+import 'package:cartivo/bottom_navigation_menu.dart';
 import 'package:cartivo/features/authentication/screens/signupPages/signup.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:iconsax/iconsax.dart';
-
 import '../../../../../utils/constants/my_sizes.dart';
 import '../../onboarding/widgets/elevated_button.dart';
+import '../forgotPassword/forgotPassword.dart';
 
 class my_login_form extends StatelessWidget {
   const new({
@@ -49,7 +50,7 @@ class my_login_form extends StatelessWidget {
             ),
 
             TextButton(
-              onPressed: () {},
+              onPressed:()=>Get.to(()=>forgetPass_screen()),
               child: Text("Forget Password"),
             ),
           ],
@@ -61,7 +62,7 @@ class my_login_form extends StatelessWidget {
           height: my_sizes.buttonHeightLarge,
           width: double.infinity,
           child: Elevated_button(
-            on_Pressed: () {  },
+            on_Pressed: ()=>Get.to(()=>bottom_navbar()),
             child: Text("Login"),
           ),
         ),

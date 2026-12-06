@@ -90,4 +90,8 @@ class my_sizes {
   static const double borderWidthEmphasized = 1.5;
   static const double dividerThickness = 1;
   static const double minimumTouchTarget = 48;
+
+  //cards
+  static const double my_primary_headerHeight = 320;
+  static const double my_searchBar_height = 55;
 }
